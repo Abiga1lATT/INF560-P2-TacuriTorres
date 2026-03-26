@@ -1,0 +1,28 @@
+@media (max-width: 768px) {
+
+    #atractivos {
+        flex-direction: column;
+    }
+
+    .imagenes {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+
+    ul {
+        display: none;
+        flex-direction: column;
+        background: #3973ad;
+    }
+
+    ul.active {
+        display: flex;
+    }
+
+    #menu-btn {
+        display: block;
+    }
+}
